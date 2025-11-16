@@ -1,0 +1,101 @@
+<!DOCTYPE html>	
+<html>
+	<head>
+		<link href="css/estilo.css" rel="stylesheet" type="text/css" media="screen"/>
+		<title>Badajoz</title>
+	</head>	
+	<body>
+		<header>
+			<img src="imagenes/10.jpg" id="cabecera"/>
+		</header>
+		<nav>
+			<a href="index.html">INICIO</a>
+			<a href="historia.html">HISTORIA</a>
+			<a href="tradiciones.html">TRADICIONES</a>
+			<a href="datosestadisticos.html">DATOS ESTADISTICOS</a>
+			<a href="informacionTuristica.html">INFORMACION TURISTICA</a>
+			<a href="contenidoMultimedia.html">CONTENIDO MULTIMEDIA</a>
+			<a href="contacto.html">CONTACTO</a>
+		</nav>
+		<section>
+			<div id="inscripcion">
+				<form action="control_form.php" method="get">
+					<br>
+					<legend>Nombre</legend>
+					<input type="text" name="nombre"/><br>
+					<legend>Apellidos</legend>
+					<input type="text" name="apellidos"/><br>
+					<legend>Teléfono</legend>
+					<input type="text" name="teléfono"/><br>
+					<legend>email</legend>
+					<input type="email" name="email"/><br>
+					<legend>Asunto</legend>
+					<input type="text" name="asunto"/><br>
+					<legend>Comentario:</legend>
+					<textarea rows="10" cols="40" name="texto"></textarea>
+					<label>Sexo:</label><br>
+					<input type="radio" name="sexo" value="hombre"/>Hombre<br>
+					<input type="radio" name="sexo" value="mujer" checked="checked"/>Mujer<br><br>
+					<label>Provincia:</label>
+					<select name="provincia">
+						<option value="a">Álava</option>
+						<option value="alb">Albacete</option>
+						<option value="ali">Alicante</option>
+						<option value="alm">Almería</option>
+						<option value="as">Asturias</option>
+						<option value="av">Ávila</option>
+						<option value="ba">Badajoz</option>
+						<option value="bar">Barcelona</option>
+						<option value="bu">Burgos</option>
+						<option value="cc">Cáceres</option>
+						<option value="ca">Cádiz</option>
+						<option value="can">Cantabria</option>
+						<option value="cas">Catellón</option>
+						<option value="cr">Ciudad Real</option>
+						<option value="co">Córdoba</option>
+						<option value="lc">La Coruña</option>
+						<option value="cu">Cuenca</option>
+						<option value="ge">Gerona</option>
+						<option value="gr">Granada</option>
+						<option value="gu">Guadalajara</option>
+						<option value="gz">Guipúzcoa</option>
+						<option value="h">Huelva</option>
+						<option value="hs">Huesca</option>
+						<option value="ib">Islas Baleares</option>
+						<option value="j">Jaén</option>
+						<option value="l">León</option>
+						<option value="le">Lérida</option>
+						<option value="lg">Lugo</option>
+						<option value="m">Madrid</option>
+						<option value="ma">Málaga</option>
+						<option value="mr">Murcia</option>
+						<option value="nv">Navarra</option>
+						<option value="o">Orense</option>
+						<option value="pl">Palencia</option>
+						<option value="lp">Las Palmas</option>
+						<option value="pn">Pontevedra</option>
+						<option value="lr">La Rioja</option>
+						<option value="sa">Salamanca</option>
+						<option value="s">Segovia</option>
+						<option value="se">Sevilla</option>
+						<option value="so">Soria</option>
+						<option value="t">Tarragona</option>
+						<option value="tn">Santa Cruz de Tenerife</option>
+						<option value="te">Teruel</option>
+						<option value="to">Toledo</option>
+						<option value="v">Valencia</option>
+						<option value="va">Valladolid</option>
+						<option value="vi">Vizcaya</option>
+						<option value="za">Zamora</option>
+						<option value="zz">Zaragoza</option>
+					</select><br><br>
+					<input required type="checkbox" value="Si" name="aceptacion"><label> Sí, he leido y acepto la politica de privacidad</label><br><br>	
+					<input type="submit" value="Envio"/><br><br><br>
+				</form>
+			</div>
+		</section>
+	</body>
+	<footer>
+        <p>&copy; 2025 Mi Página Web.</p>
+	</footer>
+</html>

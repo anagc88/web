@@ -1,0 +1,134 @@
+*{
+	margin:0px;
+	padding:0px;
+} 
+
+#cabecera{
+	width:100%;
+
+}
+
+body{
+	background-color:#dde1eb;
+}
+
+a{
+	text-decoration: none;
+	padding:12px;
+	color:#dde1eb;
+	font-family: bold;
+}
+
+nav{
+	width:90%;
+	padding-right:5%;
+	padding-top:10px;
+	padding-left:5%;
+	padding-bottom: 10px;
+	background-color: #41598c;
+}
+
+.cuerpo{
+	font-size:22px;
+	position:right;
+	left:50px;
+	top:50px;
+	width:600px;
+	height:300px;
+
+}
+
+#estadistica{
+	width: 50%;
+	margin-left: 25%;
+	margin-right: 25%;
+	text-align: left;
+}
+
+#tabla{
+	width:60%;
+	border:2px solid;
+	margin: auto;	
+}
+
+h1, h2{
+	text-align:center;
+}
+
+img{
+	width:100%;
+}  
+    
+#video{
+	text-align: center;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding:5 px 0;
+	position:fixed;
+	bottom: 0;
+    width: 100%;
+}
+
+.sidebar{
+    width:100%;
+    background-color: #dde1eb;
+    padding: 10px;
+}
+
+.link{
+    margin: 5px 0;
+    text-decoration: none;
+    color:#0000FF;
+	font-size:22px;
+	text-decoration: none;
+}
+
+#inscripcion{
+	margin-top:5px;
+	margin-left:5%;
+	width:25%;
+}
+
+.texto{
+	width: 80%;
+	margin-top: 15px;
+	margin-left: 10%;	
+	margin-right: 10%;
+	text-align: justify;
+}
+
+#div_index_01{
+	width: 100%;
+	float: right;
+}
+
+#div_index_02{
+	width: 45%;
+	float: left;
+	padding-top: 10%;
+	padding-bottom: 20%;
+	padding-right: 5%;
+}
+
+#imagen_inicio_01{
+	width: 40%;
+	margin-top: 15px;
+	float: right;
+}
+
+#div_index_03{
+	width: 40%;
+	float: right;
+	padding-top: 5%;
+	padding-bottom: 20%;
+}
+
+#imagen_inicio_02{
+	width: 50%;
+	margin-top: 15px;
+	float: left;
+}
